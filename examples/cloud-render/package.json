@@ -4,8 +4,8 @@
   "description": "Polotno cloud rendering",
   "main": "index.html",
   "scripts": {
-    "start": "parcel index.html --open",
-    "build": "parcel build index.html"
+    "start": "node init && parcel index.html --open",
+    "build": "node init && parcel build index.html"
   },
   "dependencies": {
     "parcel-bundler": "^1.6.1"

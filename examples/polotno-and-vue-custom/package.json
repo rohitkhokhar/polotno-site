@@ -4,11 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
-    "dev:editor": "parcel ./editor/index.html",
-    "build:editor": "parcel build ./editor/index.jsx --no-source-maps"
+    "dev:editor": "node init && parcel ./editor/index.html",
+    "build:editor": "node init && parcel build ./editor/index.jsx --no-source-maps"
   },
   "main": "editor.js",
   "dependencies": {

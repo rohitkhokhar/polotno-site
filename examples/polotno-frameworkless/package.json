@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Use polotno without a framework",
   "scripts": {
-    "start": "parcel index.html --open",
-    "build": "parcel build index.html"
+    "start": "node init && parcel index.html --open",
+    "build": "node init && parcel build index.html"
   },
   "dependencies": {
     "parcel-bundler": "^1.6.1"

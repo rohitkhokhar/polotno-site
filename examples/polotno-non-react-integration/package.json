@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "dev": "parcel ./editor/index.html",
-    "build": "parcel build ./editor/index.js --no-source-maps"
+    "dev": "node init && parcel ./editor/index.html",
+    "build": "node init && parcel build ./editor/index.js --no-source-maps"
   },
   "main": "editor.js",
   "author": "",
